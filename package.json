@@ -1,0 +1,1 @@
+{"name": "empty-cli", "version": "0.1.0", "description": "CLI to create empty files", "bin": {"empty": "./empty.js"}, "main": "empty.js", "scripts": {"start": "node empty.js"}, "keywords": ["empty", "file", "create", "cli"], "author": "OpenClaw 🦞", "license": "MIT"}
